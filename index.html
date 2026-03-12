@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>性格診断サイト</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#f4f4f4;
+}
+
+.container{
+background:white;
+width:500px;
+margin:50px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+display:block;
+margin:10px auto;
+padding:10px 20px;
+font-size:16px;
+cursor:pointer;
+}
+
+#result{
+font-size:20px;
+margin-top:20px;
+font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>あなたの隠れた性格診断</h1>
+
+<p>休みの日は何をする？</p>
+
+<button onclick="answer('A')">外に遊びに行く</button>
+<button onclick="answer('B')">家でゆっくり</button>
+<button onclick="answer('C')">友達と遊ぶ</button>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function answer(type){
+
+let resultText="";
+
+if(type==="A"){
+resultText="あなたは【リーダータイプ】🔥 行動力がある！";
+}
+
+if(type==="B"){
+resultText="あなたは【クリエイタータイプ】🎨 想像力が豊か！";
+}
+
+if(type==="C"){
+resultText="あなたは【ムードメーカー】😆 周りを明るくする！";
+}
+
+document.getElementById("result").innerHTML=resultText;
+
+}
+
+</script>
+
+</body>
+</html>
